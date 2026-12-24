@@ -18,7 +18,7 @@ ifsul-ads/
 ├── primeiros-jogos/            # Early Java games and programming practice
 ├── semestre-1/                 # Programming logic and discrete mathematics
 ├── semestre-2/                 # Programming I, database I, and operating systems
-├── semestre-3/                 # Data structures, OOP, and systems analysis
+├── semestre-3/                 # Data structures, OOP, database II, and systems analysis
 ├── semestre-4/                 # Mobile I, distributed systems, application testing, and Web I
 ├── semestre-5/                 # Mobile II and Web II
 └── semestre-6/                 # Advanced topics in computing
