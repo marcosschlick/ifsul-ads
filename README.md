@@ -67,7 +67,7 @@ Mobile coursework is grouped under [`semestre-4/mobile-I`](semestre-4/mobile-I/)
 
 ### Web I and Web II Projects
 
-[`semestre-4/web-I`](semestre-4/web-I/) contains introductory HTML, CSS, and JavaScript exercises, layouts, forms, tables, and static mini-sites. [`semestre-5/web-II/ProgramacionWeb2_proyecto`](semestre-5/web-II/ProgramacionWeb2_proyecto/) contains **Aura Rank**, a PHP/MySQL CRUD system with Docker Compose, PDO, relational database modeling, filtering, score history, categories, and achievements.
+[`semestre-4/web-I`](semestre-4/web-I/) contains introductory HTML, CSS, and JavaScript exercises, layouts, forms, tables, and static mini-sites. [`semestre-5/web-II`](semestre-5/web-II/) includes PHP exercises covering GET/POST requests, functions, MySQLi/PDO database integration, CRUD applications, and [`ProgramacionWeb2_proyecto`](semestre-5/web-II/ProgramacionWeb2_proyecto/) (**Aura Rank**), a PHP/MySQL CRUD system with Docker Compose, PDO, relational database modeling, filtering, score history, categories, and achievements.
 
 ### Application Testing
 
