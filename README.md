@@ -19,8 +19,9 @@ ifsul-ads/
 ├── semestre-1/                 # Programming logic
 ├── semestre-2/                 # Programming I and operating systems
 ├── semestre-3/                 # Data structures, OOP, and systems analysis
-├── semestre-4/                 # Mobile I and distributed systems
-└── semestre-5/                 # Mobile II and Web II
+├── semestre-4/                 # Mobile I, distributed systems, application testing, and Web I
+├── semestre-5/                 # Mobile II and Web II
+└── semestre-6/                 # Advanced topics in computing
 ```
 
 ## Main Areas Covered
@@ -34,7 +35,9 @@ ifsul-ads/
 | Desktop applications | Java Swing interfaces, CRUD-style academic projects, MySQL integration |
 | Backend development | Node.js/Express API and Spring Boot REST API with JPA and H2 |
 | Mobile development | Flutter apps, forms, API consumption, accessibility, geolocation, maps, sensors |
-| Web development | PHP/MySQL CRUD system, Docker Compose, relational database modeling |
+| Web development | HTML/CSS/JavaScript pages and exercises, PHP/MySQL CRUD system, Docker Compose, relational database modeling |
+| Software testing | Java/Maven unit and integration testing, TDD exercises |
+| Systems programming (C) | Advanced topics in computing exercises in C |
 
 ## Highlighted Projects
 
@@ -62,15 +65,23 @@ Early programming projects live in [`primeiros-jogos`](primeiros-jogos/), includ
 
 Mobile coursework is grouped under [`semestre-4/mobile-I`](semestre-4/mobile-I/) and [`semestre-5/mobile-II`](semestre-5/mobile-II/). The projects cover Flutter fundamentals, forms, API consumption, accessibility, MVVM organization, permissions, geolocation, OpenStreetMap integration, OSRM routing, and hardware sensors.
 
-### Web II Project
+### Web I and Web II Projects
 
-[`semestre-5/web-II/ProgramacionWeb2_proyecto`](semestre-5/web-II/ProgramacionWeb2_proyecto/) contains **Aura Rank**, a PHP/MySQL CRUD system with Docker Compose, PDO, relational database modeling, filtering, score history, categories, and achievements.
+[`semestre-4/web-I`](semestre-4/web-I/) contains introductory HTML, CSS, and JavaScript exercises, layouts, forms, tables, and static mini-sites. [`semestre-5/web-II/ProgramacionWeb2_proyecto`](semestre-5/web-II/ProgramacionWeb2_proyecto/) contains **Aura Rank**, a PHP/MySQL CRUD system with Docker Compose, PDO, relational database modeling, filtering, score history, categories, and achievements.
+
+### Application Testing
+
+[`semestre-4/testes-de-aplicacoes`](semestre-4/testes-de-aplicacoes/) contains Java/Maven projects focused on automated testing and TDD (`tdd`, `teste`, and `veiculo`).
+
+### Advanced Topics in Computing
+
+[`semestre-6/topicos-avancados`](semestre-6/topicos-avancados/) contains C programming exercises organized across basic exercises and numbered activities.
 
 ## Technologies
 
 The repository includes work with:
 
-- **Languages:** Java, Dart, JavaScript, PHP, SQL, HTML, CSS
+- **Languages:** Java, Dart, C, JavaScript, PHP, SQL, HTML, CSS
 - **Mobile:** Flutter, Android/iOS/web/desktop Flutter targets
 - **Backend:** Node.js, Express, Spring Boot, JPA
 - **Databases:** MySQL, H2
