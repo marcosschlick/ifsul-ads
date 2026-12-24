@@ -37,7 +37,7 @@ ifsul-ads/
 | Mobile development | Flutter apps, forms, API consumption, accessibility, geolocation, maps, sensors |
 | Web development | HTML/CSS/JavaScript pages and exercises, PHP/MySQL CRUD system, Docker Compose, relational database modeling |
 | Software testing | Java/Maven unit and integration testing, TDD exercises |
-| Systems programming (C) | Advanced topics in computing exercises in C |
+| Systems programming and AI | Advanced topics in computing exercises in C (data structures, dynamic allocation) and Python/Jupyter notebooks (machine learning, Hugging Face, Random Forest) |
 
 ## Highlighted Projects
 
@@ -75,13 +75,13 @@ Mobile coursework is grouped under [`semestre-4/mobile-I`](semestre-4/mobile-I/)
 
 ### Advanced Topics in Computing
 
-[`semestre-6/topicos-avancados`](semestre-6/topicos-avancados/) contains C programming exercises organized across basic exercises and numbered activities.
+[`semestre-6/topicos-avancados`](semestre-6/topicos-avancados/) contains C programming exercises (basic exercises, numbered activities, linked lists, stacks, queues, and doubly linked lists) and Python/Jupyter Notebook activities covering introductory AI, Hugging Face, and Random Forest.
 
 ## Technologies
 
 The repository includes work with:
 
-- **Languages:** Java, Dart, C, JavaScript, PHP, SQL, HTML, CSS
+- **Languages:** Java, Dart, C, Python, JavaScript, PHP, SQL, HTML, CSS
 - **Mobile:** Flutter, Android/iOS/web/desktop Flutter targets
 - **Backend:** Node.js, Express, Spring Boot, JPA
 - **Databases:** MySQL, H2
