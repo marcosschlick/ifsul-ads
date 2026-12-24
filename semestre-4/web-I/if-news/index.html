@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFNews</title>
+    <link rel="icon" href="images/logo_if.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="header_ifsul">
+      <a href="https://ifsul.edu.br/" target="_blank">
+        <img
+          class="logos_header"
+          src="images/logo_ifsul.png"
+          alt="Logo do IFSul"
+        />
+      </a>
+      <a href="https://utec.edu.uy/pt/" target="_blank">
+        <img
+          class="logos_header logos_dir"
+          src="images/logo_utec.png"
+          alt="Logo do UTEC"
+        />
+      </a>
+      <a href="https://www.utu.edu.uy/" target="_blank">
+        <img
+          class="logos_header logos_dir"
+          src="images/logo_utu.png"
+          alt="Logo do UTU"
+      /></a>
+    </header>
+
+    <nav id="menu_navegacao">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li id="categorias">
+          Categorias
+          <div id="menu_categorias">
+            <a href="esportes.html">Esportes</a>
+            <a href="#">Eventos</a>
+            <a href="#">Institucional</a>
+            <a href="#">Premiações</a>
+            <a href="envie_noticia.html">Envie uma notícia</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <div
+        id="contador_dias"
+        style="
+          background: linear-gradient(135deg, #28a745, #20c997);
+          color: white;
+          padding: 20px;
+          border-radius: 8px;
+          text-align: center;
+        "
+      >
+        <h3 style="margin: 0 0 10px 0; font-size: 1.2em">
+          ⏳ Próximo Processo Seletivo
+        </h3>
+        <p style="margin: 5px 0; font-size: 0.9em">
+          Data: <strong>18/12/2025</strong>
+        </p>
+        <p
+          id="dias_restantes"
+          style="margin: 10px 0 0 0; font-size: 1.5em; font-weight: bold"
+        ></p>
+      </div>
+
+      <section id="noticias">
+        <div id="outras_noticias">
+          <div class="noticia_pequena">
+            <img
+              src="images/noticia_1.jpeg"
+              alt="Qualificações profissionais gratuitas no IFSul"
+            />
+            <h3>
+              <a href="noticia_completa.html">
+                Cursos de “Auxiliar de Serviços Diversos” e “Caldeireiro”
+                recebem inscrições a partir de 03 de dezembro de 2025.
+                Participantes selecionados receberão bolsa-auxílio de até R$ 858
+                mensais
+              </a>
+            </h3>
+            <p>
+              A duração do estágio é de 6 meses no mínimo e máximo de 12 meses
+            </p>
+          </div>
+          <div class="noticia_pequena">
+            <img
+              src="images/noticia_2.jpg"
+              alt="Programa de Engenharia e Ciências Ambientais"
+            />
+            <h3>
+              Programa de Engenharia e Ciências Ambientais anuncia seleção de
+              estágio pós-doutoral
+            </h3>
+            <p>
+              A duração do estágio é de 6 meses no mínimo e máximo de 12 meses
+            </p>
+          </div>
+          <div class="noticia_pequena">
+            <img src="images/noticia_3.jpg" alt="Câmpus Lajeado e Sapiranga" />
+            <h3>
+              Câmpus Lajeado e Sapiranga abrem seleção para professores/as
+              substitutos/as
+            </h3>
+            <p>As vagas são para a área de Letras</p>
+          </div>
+          <div class="noticia_pequena">
+            <img
+              src="images/noticia_4.jpeg"
+              alt="Formação de letramento racial"
+            />
+            <h3>IFSul realiza formação de letramento racial na Reitoria</h3>
+            <p>
+              Atividade ocorreu no dia 24 de novembro e foi voltada a
+              servidores, coordenadores, diretores sistêmicos e pró-reitores
+              ligados às pautas relativas à igualdade racial
+            </p>
+          </div>
+          <div class="noticia_pequena">
+            <img
+              src="images/noticia_5.jpeg"
+              alt="Novas vagas para bolsistas docentes"
+            />
+            <h3>
+              Novas vagas para bolsistas docentes para cursos FIC abrem
+              inscrições
+            </h3>
+            <p>Inscrições podem ser feitas até 10 de dezembro</p>
+          </div>
+          <div class="noticia_pequena">
+            <img src="images/noticia_6.jpg" alt="Mostra de Produção do IFSul" />
+            <h3>Mostra de Produção do IFSul começa nesta terça-feira (2)</h3>
+            <p>
+              Edição de 2025 ocorre no câmpus Novo Hamburgo e traz como novidade
+              a primeira Mostra de Inovação Mão na Massa e o 1º Torneio de
+              Robótica
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="depoimentos">
+        <h2>Depoimentos de Estudantes</h2>
+        <div id="carrossel_depoimentos">
+          <div class="depoimento ativo">
+            <p>"Ótima experiência no IFSul!"</p>
+            <span>- João Silva</span>
+          </div>
+          <div class="depoimento">
+            <p>"Professores muito qualificados."</p>
+            <span>- Maria Santos</span>
+          </div>
+          <div class="depoimento">
+            <p>"Infraestrutura excelente."</p>
+            <span>- Pedro Oliveira</span>
+          </div>
+        </div>
+        <div id="controles_depoimentos">
+          <button id="anterior">◀</button>
+          <button id="proximo">▶</button>
+        </div>
+      </section>
+    </main>
+
+    <footer id="rodape">
+      <p>IFNews - Notícias do IFSul</p>
+      <p>Desenvolvido por Marcos Schlick</p>
+      <p>&copy; 2025 IFNews - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ex3</title>
+    <style type="text/css">
+      body {
+        margin: 0;
+        background-color: #d90000;
+        color: #ffffff;
+        font-size: 16px;
+      }
+      #fonte {
+        text-align: right;
+      }
+      #cor {
+        text-align: right;
+      }
+      #tudo {
+        margin: 0 auto;
+        width: 800px;
+      }
+      #menu {
+        width: 200px;
+        float: left;
+      }
+      #noticias,
+      #parceiros {
+        display: none;
+      }
+      #centro {
+        width: 600px;
+        float: right;
+      }
+      h1 {
+        text-align: center;
+        color: #ffc200;
+      }
+      span {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="tudo">
+      <div id="fonte">
+        Fonte: <span id="aumentarFonte">A+</span>
+        <span id="normalFonte">A</span> <span id="diminuirFonte">A-</span>
+      </div>
+      <div id="cor">
+        Alto Contraste: <span id="altoContrasteOn">On</span>
+        <span id="altoContrasteOff">Off</span>
+      </div>
+      <h1>ClicFronteira</h1>
+      <div id="menu">
+        <span>Inicio</span><br />
+
+        <span id="btnNoticias">Noticias</span><br />
+
+        <div id="noticias">
+          Hoje<br />
+          Esse mês<br />
+          Procurar<br />
+        </div>
+
+        <span id="btnParceiros">Parceiros</span><br />
+
+        <div id="parceiros">
+          Ferragem Nochi<br />
+          Supermercado Righ<br />
+          Allianz Seguros<br />
+        </div>
+      </div>
+      <div id="centro">
+        <h2>Show do SPC agita a cidade</h2>
+        <img src="spc.jpg" width="400" />
+        <p>Show ocorreu no último sábado movimentou a fronteira</p>
+        <a href="#" style="color: white" id="link">Veja mais</a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

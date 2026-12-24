@@ -1,0 +1,158 @@
+div {
+  border: 1px solid;
+}
+
+/* Exercício 1 */
+.ex1-container {
+  margin-bottom: 40px;
+}
+
+.ex1-um {
+  background-color: #7bff00;
+  min-height: 200px;
+}
+
+.ex1-dois {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  grid-auto-rows: minmax(200px, auto);
+}
+
+.ex1-doisa {
+  background-color: #ff1a1a;
+}
+
+.ex1-doisb {
+  background-color: #8a2be2;
+}
+
+.ex1-doisc {
+  background-color: #ff00ff;
+}
+
+.ex1-tres {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  grid-auto-rows: minmax(200px, auto);
+}
+
+.ex1-tresa {
+  background-color: #0066ff;
+}
+
+.ex1-tresb {
+  background-color: #ff3300;
+}
+
+/* Exercício 2 */
+.ex2-container {
+  margin-bottom: 40px;
+}
+
+.ex2-um {
+  background-color: #7bff00;
+  min-height: 200px;
+  margin-bottom: 8px;
+}
+
+.ex2-dois {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-auto-rows: minmax(200px, auto);
+  row-gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ex2-doisa {
+  background-color: #ff1a1a;
+}
+
+.ex2-doisb {
+  background-color: #0066ff;
+}
+
+/* Exercício 3 */
+.ex3-container {
+  margin-bottom: 40px;
+}
+
+.ex3-container1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 100px;
+  row-gap: 10px;
+  column-gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ex3-um {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 3;
+  background-color: #ff1a1a;
+}
+
+.ex3-dois {
+  background-color: #0066ff;
+}
+
+.ex3-tres {
+  background-color: #ff00ff;
+}
+
+.ex3-container2 {
+  border: 2px solid;
+  border-color: #ff1a1a;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: 100px;
+  column-gap: 2px;
+  background-color: #ff1a1a;
+  margin-bottom: 10px;
+}
+
+.ex3-quatro {
+  background-color: #8a2be2;
+  min-height: 98px;
+}
+
+.ex3-container3 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 100px;
+  row-gap: 10px;
+  column-gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ex3-cinco {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 2;
+  background-color: #ff1a1a;
+}
+
+.ex3-seis {
+  grid-column-start: 4;
+  grid-column-end: 5;
+  grid-row-start: 1;
+  grid-row-end: 3;
+  background-color: #0066ff;
+}
+
+.ex3-sete {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 2;
+  grid-row-end: 3;
+  background-color: #ff1a1a;
+}
+
+.ex3-container4 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: 100px;
+  background-color: #7bff00;
+}

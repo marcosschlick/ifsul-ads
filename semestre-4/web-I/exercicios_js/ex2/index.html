@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ex2</title>
+  </head>
+  <body align="center">
+    <h1>Treinador de Futebol</h1>
+    Jogador:<input type="text" id="texto" />
+    <br />
+    <br />
+    <button id="goleiro">Goleiro</button>
+    <button id="fixo">Fixo</button>
+    <button id="alaEsq">Ala Esquerda</button>
+    <button id="alaDir">Ala Direta</button>
+    <button id="pivo">Pivô</button>
+
+    <table
+      border="1"
+      style="
+        width: 800px;
+        background-color: lightgreen;
+        height: 400px;
+        text-align: center;
+      "
+      align="center"
+    >
+      <thead>
+        <th colspan="4">Seleção</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="4" id="tdGoleiro">Goleiro</td>
+        </tr>
+        <tr>
+          <td id="tdAlaEsq">Ala Esquerda</td>
+          <td id="tdFixo">Fixo</td>
+        </tr>
+        <tr>
+          <td id="tdPivo">Pivô</td>
+          <td id="tdAlaDir">Ala Direita</td>
+        </tr>
+      </tbody>
+    </table>
+    Regras: Pegar o nome informado pelo usuário no input Jogador e posiciná-lo
+    na posição indicada pelo botão.
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+body {
+  background-color: greenyellow;
+}
+
+h1 {
+  color: red;
+}
+
+#p1 {
+  color: white;
+}
+
+h2 {
+  background-color: black;
+  color: white;
+}
+
+#letra1 {
+  color: yellow;
+}
+
+#letra2 {
+  color: gray;
+}
+
+#letra3 {
+  color: pink;
+}
+
+#p2 {
+  color: black;
+}

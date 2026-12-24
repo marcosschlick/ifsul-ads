@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+  </head>
+  <body>
+    <h1>Hello, World!</h1>
+    <h2>Aula sobre formulários!</h2>
+    <form action="#">
+      <fieldset>
+        <legend>Apresente-se</legend>
+        <p>
+          <label for="nome"> Nome: </label>
+          <input type="text" name="nome" id="nome" required />
+        </p>
+        <p>
+          <label for="sobrenome"> Sobrenome: </label>
+          <input type="text" name="sobrenome" id="sobrenome" />
+        </p>
+      </fieldset>
+      <p>
+        <label for="email"> Email: </label
+        ><input type="email" name="email" id="email" />
+      </p>
+      <p>
+        <label for="senha"> Senha: </label>
+        <input
+          type="password"
+          name="senha"
+          id="senha"
+          placeholder="sua senha"
+        />
+      </p>
+      <p>
+        <label for="genero"> Gênero: </label>
+        <input type="radio" name="genero" value="fem" id="genero" />fem
+        <input type="radio" name="genero" value="masc" />masc
+        <input type="radio" name="genero" value="outro" />outro
+      </p>
+      <p>
+        Interesses
+        <input type="checkbox" name="futebol" />Futebol
+        <input type="checkbox" name="musica" />Música
+        <input type="checkbox" name="volei" />Vôlei
+      </p>
+      <p>
+        Data de nascimento
+        <input type="date" name="nascimento" />
+      </p>
+      <p>
+        <label for="sobre">Sobre você:</label>
+        <br />
+        <textarea name="sobre" id="sobre"></textarea>
+      </p>
+      <p>
+        <label for="foto">Adicione uma foto sua:</label>
+        <br />
+        <input type="file" name="foto" id="foto" />
+      </p>
+      <p>
+        <label for="cidade">Cidade:</label>
+        <select name="cidade" id="cidade" required>
+          <option value="" selected>-- Selcione --</option>
+          <option value="rivera">Rivera</option>
+          <option value="livramento">Livramento</option>
+          <option value="durazno">Durazno</option>
+          <option value="tranqueras">Tranqueras</option>
+          <option value="cerropelado">Cerro Pelado</option>
+        </select>
+      </p>
+      <p>
+        <label for="termos">Termos e Condições de Privacidade</label>
+        <br />
+        <input type="checkbox" name="termos" id="termos" checked />Declaro que
+        li e concordo.
+      </p>
+      <button type="reset">Limpar</button>
+      <button type="submit">Enviar</button>
+    </form>
+  </body>
+</html>

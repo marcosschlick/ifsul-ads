@@ -1,0 +1,23 @@
+div {
+  border: 1px solid;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 20px;
+  column-gap: 100px;
+}
+
+/*
+.um {
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+*/
+
+.tres {
+  grid-row-start: 1;
+  grid-row-end: 3;
+  grid-column-start: 3;
+}

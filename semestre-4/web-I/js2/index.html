@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>atividades</title>
+  </head>
+  <body>
+    <h1>Atividades</h1>
+    <h2>1. dias para o próximo aniversário:</h2>
+    Data<input type="date" id="dateEx1" />
+    <p id="pEx1"></p>
+    <button id="btnEx1">Calcular</button>
+
+    <h2>2. elevar um número ao outro:</h2>
+    Base:<input type="number" id="number1Ex2" /> Expoente:<input
+      type="number"
+      id="number2Ex2"
+    />
+    <p>Resultado = <span id="resultadoEx2"></span></p>
+    <button id="btnEx2">Elevar</button>
+
+    <h2>3. buscar palavra em array:</h2>
+    Palavra:<input type="text" id="inputEx3" />
+    <p id="pEx3"></p>
+    <button id="btnEx3">Pesquisar</button>
+
+    <h2>4. adicionar item no começo do array:</h2>
+    Palavra:<input type="text" id="inputEx4" />
+    <p id="pEx4"></p>
+    <button id="btnEx4">Adicionar</button>
+
+    <h2>5. adicionar item no final do array:</h2>
+    Palavra:<input type="text" id="inputEx5" />
+    <p id="pEx5"></p>
+    <button id="btnEx5">Adicionar</button>
+
+    <script>
+      // exercício 1
+      const inputDateEx1 = document.getElementById("dateEx1");
+      const pDiasEx1 = document.getElementById("pEx1");
+      const btnEx1 = document.getElementById("btnEx1");
+
+      btnEx1.onclick = function () {
+        let birthDay = new Date(inputDateEx1.value);
+        const today = new Date();
+        birthDay.setFullYear(today.getFullYear());
+
+        if (today.getDate() > birthDay.getDate()) {
+          birthDay.setFullYear(birthDay.getFullYear() + 1);
+        }
+
+        const diffTime = birthDay - today;
+        const days = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+        pDiasEx1.innerHTML = `Faltam ${days} para o seu próximo aniversário`;
+      };
+
+      // exercício 2
+      const inputNumero1Ex2 = document.getElementById("number1Ex2");
+      const inputNumero2Ex2 = document.getElementById("number2Ex2");
+      const spandEx2 = document.getElementById("resultadoEx2");
+      const btnEx2 = document.getElementById("btnEx2");
+
+      btnEx2.onclick = function () {
+        const num1 = inputNumero1Ex2.value;
+        const num2 = inputNumero2Ex2.value;
+
+        let resultado = Math.pow(num1, num2);
+
+        spandEx2.textContent = resultado;
+      };
+
+      // array para os exercícios 3, 4 e 5
+      const array = [
+        "Teste",
+        "Passe",
+        "Leite",
+        "Café",
+        "HTML",
+        "JAVA",
+        "JS",
+        "CSS",
+        "Casa",
+      ];
+
+      // exercício 3
+      const inputEx3 = document.getElementById("inputEx3");
+      const pEx3 = document.getElementById("pEx3");
+      const btnEx3 = document.getElementById("btnEx3");
+
+      btnEx3.onclick = function () {
+        const word = inputEx3.value;
+
+        for (var i = 0; i < array.length; i++) {
+          if (array[i].toLowerCase() == word.toLowerCase()) {
+            pEx3.innerHTML = `A palavra ${word} está na posição ${i}`;
+            return;
+          }
+        }
+        pEx3.innerHTML = `A palavra ${word} não está presente no array`;
+      };
+
+      // exercício 4
+      const inputEx4 = document.getElementById("inputEx4");
+      const pEx4 = document.getElementById("pEx4");
+      const btnEx4 = document.getElementById("btnEx4");
+
+      btnEx4.onclick = function () {
+        const word = inputEx4.value;
+        if (word) {
+          array.unshift(word);
+          pEx4.innerHTML = array;
+        }
+      };
+
+      // exercício 5
+      const inputEx5 = document.getElementById("inputEx5");
+      const pEx5 = document.getElementById("pEx5");
+      const btnEx5 = document.getElementById("btnEx5");
+
+      btnEx5.onclick = function () {
+        const word = inputEx5.value;
+        if (word) {
+          array.push(word);
+          pEx5.innerHTML = array;
+        }
+      };
+    </script>
+  </body>
+</html>

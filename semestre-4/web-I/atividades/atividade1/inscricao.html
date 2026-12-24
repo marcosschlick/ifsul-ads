@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ads ifsul</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a class="header-text header" href="./inscricao.html">INSCREVA-SE</a>
+      <a class="header-text header" href="./disciplinas.html"
+        >MATRIZ CURRÍCULAR</a
+      >
+      <a class="header-text header" href="./photos.html">FOTOS</a>
+      <a class="suarez header-text header" href="./videos.html">VÍDEO</a
+      ><a class="suarez header-text header" href="./video_suarez.html">S</a>
+      <a href="https://ifsul.edu.br/" target="_blank"
+        ><img
+          class="header-images header"
+          id="s-escondido"
+          src="./images/ifsul.png"
+          alt="Foto do IFSul "
+      /></a>
+      <a href="https://www.utu.edu.uy//" target="_blank"
+        ><img
+          class="header-images header"
+          src="./images/utu.png"
+          alt="Foto da UTU"
+      /></a>
+      <a href="https://utec.edu.uy/pt/" target="_blank"
+        ><img
+          class="header-images header"
+          src="./images/utec.png"
+          alt="Foto da UTEC"
+      /></a>
+    </div>
+
+    <div class="form-container">
+      <h1 class="form-title">Formulário de Inscrição</h1>
+
+      <form>
+        <div class="form-group">
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="endereco">Endereço:</label>
+          <textarea id="endereco" name="endereco" rows="3" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="foto">Foto (URL):</label>
+          <input
+            type="url"
+            id="foto"
+            name="foto"
+            placeholder="https://exemplo.com/foto.jpg"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone" name="telefone" required />
+        </div>
+
+        <div class="form-group">
+          <label for="nascimento">Data de Nascimento:</label>
+          <input type="date" id="nascimento" name="nascimento" required />
+        </div>
+
+        <button type="submit" class="submit-btn">Enviar Inscrição</button>
+      </form>
+    </div>
+    <div class="footer">
+      <p class="footer-text">desenvolvido por</p>
+      <a href="https://github.com/marcosschlick" target="_blank"
+        ><img
+          class="footer-images"
+          src="https://images.icon-icons.com/3685/PNG/512/github_logo_icon_229278.png"
+          alt="GitHub's logo"
+      /></a>
+      <p class="footer-text">todos os direitos reservados.</p>
+    </div>
+  </body>
+</html>
