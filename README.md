@@ -1,6 +1,6 @@
 # ifsul-ads
 
-Academic portfolio and code archive for the **Analysis and Systems Development** program at **IFSul - Campus Santana do Livramento**.
+Complete academic portfolio and code archive from the **Analysis and Systems Development** binational program at **IFSul - Campus Santana do Livramento** and **UTEC** (2024/1 - 2026/2).
 
 This repository organizes programming exercises, practical exams, course projects, and study material developed throughout the program. It is structured by semester and subject so the evolution from programming fundamentals to web, mobile, backend, databases, distributed systems, and software design can be followed over time.
 
@@ -36,6 +36,7 @@ ifsul-ads/
 | Backend development | Node.js/Express API and Spring Boot REST API with JPA and H2 |
 | Mobile development | Flutter apps, forms, API consumption, accessibility, geolocation, maps, sensors |
 | Web development | HTML/CSS/JavaScript pages and exercises, PHP/MySQL CRUD system, Docker Compose, relational database modeling |
+| Databases | SQL scripts, DDL/DML/DQL, joins, subqueries, stored procedures, triggers, and functions |
 | Software testing | Java/Maven unit and integration testing, TDD exercises |
 | Systems programming and AI | Advanced topics in computing exercises in C (data structures, dynamic allocation) and Python/Jupyter notebooks (machine learning, Hugging Face, Random Forest) |
 
@@ -117,7 +118,7 @@ Then navigate to the desired project folder and follow its local README or proje
 
 ## Status
 
-This repository is continuously updated as new academic work is produced, reviewed, renamed, or reorganized.
+Completed. All six semesters of the Analysis and Systems Development program (2024/1 - 2026/2) have been concluded, and this repository serves as a consolidated archive of the coursework developed during the degree.
 
 ## License
 
