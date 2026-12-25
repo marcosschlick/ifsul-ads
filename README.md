@@ -47,7 +47,7 @@ Early programming projects live in [`primeiros-jogos`](primeiros-jogos/), includ
 
 ### Programming I Final Project
 
-[`semestre-2/programacao-1/projeto-final`](semestre-2/programacao-1/projeto-final/) contains a Java desktop asset management system with CRUD screens and MySQL connectivity. It is one of the first larger projects in the repository and shows the transition from isolated exercises to a complete application.
+[`semestre-2/programacao-I/projeto-final`](semestre-2/programacao-I/projeto-final/) contains a Java desktop asset management system with CRUD screens and MySQL connectivity. It is one of the first larger projects in the repository and shows the transition from isolated exercises to a complete application.
 
 ### Operating Systems Exercises
 
@@ -59,7 +59,7 @@ Early programming projects live in [`primeiros-jogos`](primeiros-jogos/), includ
 
 ### Backend and Distributed Systems
 
-[`semestre-3/analise-de-sistemas/nodejs-calculadora-atraso`](semestre-3/analise-de-sistemas/nodejs-calculadora-atraso/) is a Node.js/Express project, while [`semestre-4/sistemas-distribuidos/events-on-map`](semestre-4/sistemas-distribuidos/events-on-map/) is a Spring Boot application using JPA, H2, Docker, and a small frontend for event management.
+[`semestre-3/analise-de-sistemas-I/nodejs-calculadora-atraso`](semestre-3/analise-de-sistemas-I/nodejs-calculadora-atraso/) is a Node.js/Express project, while [`semestre-4/sistemas-distribuidos/events-on-map`](semestre-4/sistemas-distribuidos/events-on-map/) is a Spring Boot application using JPA, H2, Docker, and a small frontend for event management.
 
 ### Flutter Mobile Projects
 
